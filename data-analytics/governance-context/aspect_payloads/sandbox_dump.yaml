@@ -1,0 +1,7 @@
+my-project1234-490112.us-central1.official-data-product-spec:
+  data:
+    product_tier: BRONZE_ADHOC
+    data_domain: LOGISTICS
+    usage_scope: INTERNAL_ONLY
+    update_frequency: DAILY_BATCH
+    is_certified: false

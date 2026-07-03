@@ -1,0 +1,7 @@
+my-project1234-490112.us-central1.official-data-product-spec:
+  data:
+    product_tier: SILVER_STANDARD
+    data_domain: MARKETING
+    usage_scope: INTERNAL_ONLY
+    update_frequency: REALTIME_STREAMING
+    is_certified: true
